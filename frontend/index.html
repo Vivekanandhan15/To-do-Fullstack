@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Todo List</h1>
+
+       <div class="taskcontainer">
+
+        <div class="field">
+            <label for="Task">Task</label>
+            <input type="text" id="Task" placeholder="Enter task">
+        </div>
+
+        <div class="field priority-group">
+            <label>Priority :</label>
+            <label><input type="radio" name="Priority" value="High"> High</label>
+            <label><input type="radio" name="Priority" value="Medium"> Medium</label>
+            <label><input type="radio" name="Priority" value="Low"> Low</label>
+        </div>
+
+        <div class="field">
+            <label for="Due">Due Date</label>
+            <input type="date" id="Due">
+        </div>
+
+        <button id="addTask" class="Addbutton">Add</button>
+        </div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Task</th>
+                        <th>Priority</th>
+                        <th>Due Date</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="taskList"></tbody>
+            </table>
+        </div>
+    </div>  
+    <script src="script.js"></script>
+</body>
+</html>
